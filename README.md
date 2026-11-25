@@ -33,7 +33,7 @@ I'm a computer science student, moving into AI engineering. What I care about mo
 
 Active work in progress:
 
--  Learning **AI engineering**: LLM apps, RAG, agents, and evaluation
+-  Learning **AI engineering**: LLM apps, agents, and evaluation
 
 <br/>
 
