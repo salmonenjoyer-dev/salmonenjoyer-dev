@@ -8,7 +8,7 @@
   </a>
 </p>
 
-<h1 align="center">Sopheaktra Chhouy</h1>
+<h1 align="center">Sopheaktra</h1>
 
 <p align="center">
   <strong>AI Engineering • ML Systems • Space</strong><br/>
