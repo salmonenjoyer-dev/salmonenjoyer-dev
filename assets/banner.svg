@@ -121,10 +121,6 @@
       0%, 100% { opacity: 0.2; }
       50% { opacity: 0.95; }
     }
-    @keyframes hud-blink {
-      0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0.2; }
-    }
     .corona {
       transform-origin: 400px 160px;
       animation: pulse-corona 5.5s ease-in-out infinite;
@@ -167,7 +163,6 @@
     .star-1 { animation: twinkle 3.1s ease-in-out infinite; }
     .star-2 { animation: twinkle 4.4s ease-in-out infinite 1.2s; }
     .star-3 { animation: twinkle 2.7s ease-in-out infinite 2.1s; }
-    .status-dot { animation: hud-blink 1.4s steps(1) infinite; }
   </style>
 
   <g clip-path="url(#banner-clip)">
