@@ -1,4 +1,3 @@
-
 <h1 align="center">Sopheaktra</h1>
 
 <p align="center">
@@ -19,9 +18,9 @@
 
 | System | What It Does & Technical Receipt | Stack |
 | :--- | :--- | :--- |
-| **[Gitlaxy](https://github.com/salmonenjoyer68/Gitlaxy)** | Procedural galaxy generator rendering live GitHub contribution graphs as light/dark animated spirals (featured above). | `Python` `GitHub Actions` |
-| **[Project 2 Name](https://github.com/salmonenjoyer68/REPO-2)** | *[1-line outcome: e.g., Multi-agent evaluation pipeline with deterministic trace logging and sub-2s latency.]* | `FastAPI` `LangChain` `PostgreSQL` |
-| **[Project 3 Name](https://github.com/salmonenjoyer68/REPO-3)** | *[1-line outcome: e.g., Spatio-temporal ML model or interactive portfolio experiment — link live demo if available.]* | `PyTorch` `TypeScript` `Docker` |
+| **[Sol-O](https://github.com/salmonenjoyer68/sol-o)** | Solar-system multi-agent AI orchestration engine (web + terminal) coordinating 3–7 specialized worker agents with deterministic task-completion alignment. | `Python` `TypeScript` `FastAPI` |
+| **[Origami](https://github.com/salmonenjoyer68/origami)** | Full-stack 3D mesh generation web app transforming text/image prompts into downloadable `.glb` assets via async generation pipelines. | `Next.js` `FastAPI` `Tailwind CSS` |
+| **[Don't Get Rusty](https://github.com/salmonenjoyer68/dont-get-rusty)** | Hands-on Rust systems programming repository covering ownership, concurrency, CLI tooling, and memory-safe patterns. | `Rust` |
 
 ---
 
