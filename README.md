@@ -5,7 +5,7 @@
 <h1 align="center">Sopheaktra</h1>
 
 <p align="center">
-  <strong>AI Engineering • ML Systems • Space</strong><br/>
+  <strong>I like AI and space</strong><br/>
   Turning complex ML research into fast, deterministic, user-facing software.
 </p>
 
