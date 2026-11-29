@@ -1,12 +1,3 @@
-<p align="center">
-  <a href="https://github.com/salmonenjoyer68/Gitlaxy">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salmonenjoyer68/Gitlaxy/main/galaxy/galaxy-dark.gif" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/salmonenjoyer68/Gitlaxy/main/galaxy/galaxy-light.gif" />
-      <img alt="Gitlaxy contribution spiral" src="https://raw.githubusercontent.com/salmonenjoyer68/Gitlaxy/main/galaxy/galaxy-dark.gif" width="320" />
-    </picture>
-  </a>
-</p>
 
 <h1 align="center">Sopheaktra</h1>
 
