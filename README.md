@@ -9,13 +9,6 @@
   Turning complex ML research into fast, deterministic, user-facing software.
 </p>
 
-<p align="center">
-  <a href="https://salmonenjoyer68.github.io/"><img src="https://img.shields.io/badge/Live_Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:chhouysopheaktra30@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <!-- Add your LinkedIn URL inside href below when ready -->
-  <!-- <a href="https://linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> -->
-</p>
-
 ---
 
 ### Proof of Work
