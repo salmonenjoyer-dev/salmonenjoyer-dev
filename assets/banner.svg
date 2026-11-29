@@ -289,7 +289,6 @@
 
     
     <g font-family="monospace" font-size="10" fill="#8b9bb4" opacity="0.82">
-      <text x="24" y="30" letter-spacing="1.5">SOPHEAKTRA // EVENT_HORIZON</text>
       <text x="776" y="30" text-anchor="end" letter-spacing="1">M = 4.3×10⁶ M☉</text>
       <text x="24" y="300" letter-spacing="1">R_S = 2GM/c²</text>
       <circle class="status-dot" cx="655" cy="296.5" r="2.8" fill="#ff9d2e" />
