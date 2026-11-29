@@ -49,4 +49,4 @@
 ### Connect
 
 Open to **AI engineering internships and junior roles** focused on shipping real-world ML and agentic systems.  
-Reach out directly at **[chhouysopheaktra30@gmail.com](mailto:chhouysopheaktra30@gmail.com)** or explore more at **[salmonenjoyer68.github.io](https://salmonenjoyer68.github.io/)**.
+Reach out directly at **[chhouysopheaktra30@gmail.com](mailto:chhouysopheaktra30@gmail.com)** or explore more at **[salmonenjoyer-dev.github.io](https://salmonenjoyer-dev.github.io/)**.
